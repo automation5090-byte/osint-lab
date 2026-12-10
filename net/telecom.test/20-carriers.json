@@ -1,0 +1,38 @@
+{
+  "network": "Nile Telecom Registry (training dataset)",
+  "country": "EG",
+  "calling_code": "+20",
+  "prefixes": {
+    "010": {
+      "operator": "فودافون مصر (Vodafone Egypt)",
+      "operator_en": "Vodafone Egypt",
+      "region": "الإسكندرية",
+      "type": "mobile"
+    },
+    "011": {
+      "operator": "اتصالات مصر (Etisalat Egypt)",
+      "operator_en": "Etisalat Egypt",
+      "region": "القاهرة",
+      "type": "mobile"
+    },
+    "012": {
+      "operator": "أورنج مصر (Orange Egypt)",
+      "operator_en": "Orange Egypt",
+      "region": "الجيزة",
+      "type": "mobile"
+    },
+    "015": {
+      "operator": "المصرية للاتصالات (WE)",
+      "operator_en": "Telecom Egypt",
+      "region": "المنصورة",
+      "type": "mobile"
+    },
+    "02": {
+      "operator": "المصرية للاتصالات (WE)",
+      "operator_en": "Telecom Egypt",
+      "region": "القاهرة الكبرى",
+      "type": "landline"
+    }
+  },
+  "note": "قاعدة بيانات تدريبية على نطاق .test. لا تعكس أي بيانات مشغلين حقيقية."
+}
